@@ -1,0 +1,159 @@
+tw {
+color:#070707;
+background-color: #070707;
+}
+tw:hover {
+  color:var(--colortextgen);
+background-color: var(--bodyline);
+} 
+
+.imageprez{width : 70px; height : 70px;}
+.partpreza {display:flex;gap:3px;align-items:left;justify-content:start; background-color: var(--bodyline);
+    padding: 10px;}
+
+:root{
+/*couleurs du forum*/
+    --fondb: #070707; /*correspond au fond du forum*/
+  --bodyline: #0f0f0f; /*correspond partie intérieur*/
+  --titre2:#999696;
+  --titre2pa:#999696;
+  --annonces:#070707;
+  --blocann: #0f0f0f;
+    --bqeelim: url('https://images2.imgbox.com/b6/ce/W7USiIN8_o.png');
+    --catimg: url('https://images2.imgbox.com/09/9a/B0QS1QBo_o.png');
+    --colortextgen: #868686!important;
+    --bordertxt: 1px solid #8a8080;
+    --bordertxt2: 2px solid #8a8080;
+   --borderforum: 1px #242424; solid;
+--ital4: #502d25;
+  --titrefow:  #bcbcbc;
+  --titlefow1 :#8a8080;
+    --titlefow2 :#685e72;
+  --slide: llinear-gradient(#0f0f0f,#a38380,#0f0f0f);
+    --slider:#8a8080;
+  --switchtxt: #c0aaac;
+    --color-text: #aa835c;
+  --color-bg: #;
+  --color-delete: #aa835c; /**cercle croix suppr**/
+  --color-tooltip: #0f0f0f; /**case nom**/
+  --color-squircle: #0f0f0f; /**cercle ajouter**/
+  --color-accent: #aa835c;
+  --color-button: #aa835c; /**croix pour ajouter**/
+  --color-pill: #aa835c; /**rond à coté perso actif**/
+  --gap-size: 16px;
+  --ease: cubic-bezier(0.4, 0.0, 0.2, 1);
+  --ease-bounce: cubic-bezier(0.43, 0.09, 0.38, 2.56);
+  --ilogo :url('https://images2.imgbox.com/6f/2f/BaQPNEEU_o.png');
+  --fonditem: #ffffff;
+    --bordsujet: #4c4c4c;
+  --gifpa:url('https://images2.imgbox.com/b6/14/bbe9s9b9_o.gif');
+  --fonddiv: #303030;
+   --infimp: #8a8080;  
+}
+
+/* ----- CODAGES DES COULEURS  -----*/
+/***** Les mots spéciaux*****/
+lname {font-family: Oswald; font-style: normal; font-weight: bold; text-transform: uppercase; color: var(--titre2pa); font-size: 11px;}
+@font-face { font-family: "skinny"; src: url('https://www.aht.li/3403887/Skinny.ttf'); format(“opentype”);}
+hh { color:#a46f34 ; font-family: oswald;font-size: 8px; text-transform: uppercase; font-weight: lighter;}
+soustitre {margin-top:8px; font-size:10px; text-transform:uppercase; letter-spacing:1.7px; color:#88919b;text-shadow: 0 0 2px; /* top subtitle color */}
+soustitre2 { margin-top:8px; font-family:muli; font-size:10px; text-transform:uppercase; letter-spacing:1.7px; color:#ac4437; text-shadow: 0 0 2px; /* top subtitle color */}
+soustitre4 { margin-top:8px; font-family:muli; font-size:9px; text-transform:uppercase; letter-spacing:1.7px; color:#ac4437; text-shadow: 0 0 2px; /* top subtitle color */}
+.tittit {text-transform: uppercase; font-family: cinzel; font-style: normal; font-weight: normal; color: #356261; font-size: 30px; text-align: center; line-height: 20px;width: 450px;text-shadow: 0 0 2px}
+.grandbann { opacity: 0.7;  padding: 7px; border: 1px solid #141414;  width: 450px;  margin-top: 7px; margin-bottom: 7px; background:#2B2E32;text-align:center;}
+.lignerp{border-top: 1px solid #aa835c; margin: 2px; width: 250px;}
+.ligneadmin{ border-top: 1px solid #a38380; margin: 2px; width: 450px;margin-top: 5px;}
+c {color: #a16459!important; font-family: oswald; font-size: 9px; letter-spacing: 1px; text-transform: uppercase;}
+resa {color:#886888; font-size:12px;} 
+pv {color:#88844d; font-size:12px; }
+scenar {color:#3B9C9C; font-size:12px;}
+pris {font-family: muli; font-size: 10px; text-transform: uppercase; letter-spacing: 1.7px; color: #ff0000; text-shadow: 0 0 2px;}
+libre {font-family: muli; font-size: 10px; text-transform: uppercase; letter-spacing: 1.7px; color: #339933; text-shadow: 0 0 2px;}
+réservé {font-family: muli; font-size: 10px; text-transform: uppercase; letter-spacing: 1.7px; color: #ff6600; text-shadow: 0 0 2px;}
+
+/* COULEURS DES GROUPES */
+blood {color:#A84A4A;}
+cursed {color:#706D99;}
+shifters {color:#3A6A24;}
+psy {color:#B0AC68;}
+human {color:#689FB3;}
+spells {color:#A488AD;}
+half {color: #c28842;}
+pnj {color: #787680;}
+lilium {color: #5C8D64}
+
+/* MISES EN FORME SPECIALES GROUPES */
+blood1 {font-family: cinzel; font-style: normal; font-weight: bold; text-transform: uppercase; color: #A84A4A; font-size: 11px;}
+
+/* MISE EN FORME ADMINISTRATIVES */
+souli { border-bottom: 1px solid #356261 ; padding-bottom: 1px; text-decoration: none!important;}
+ital {color: #aa835c; font-style: italic; letter-spacing: 1px; font-weight: bold;}
+ital2 {color: #929293;font-style: italic;letter-spacing: 1px;}
+ital4 {color: var(--it4); font-style: italic;}
+ital3 {color: #999696; font-style: italic;}
+titreimportant {color:#a16459;}
+petititre { font-family: oswald;font-size: 9px;letter-spacing: 1px;text-transform: uppercase;color: #714242!important;}
+infoimp {color: var(--infimp);font-size: 11px;text-transform: uppercase;letter-spacing: 1px;font-family: oswald;text-shadow: 0 0 1px!important;}
+infoimp2 {color: #43746d;font-size: 11px;text-transform: uppercase; letter-spacing: 1px; font-family: oswald;text-shadow: 0 0 1px!important;}
+infoimp3 {color: var(--it4); font-size: 13px;letter-spacing: 1px;font-family: oswald;text-shadow: 0 0 1px!important;}
+infosouscat {font-weight: 700;font-style: italic; font-weight: ;letter-spacing: 3px; color: #aa835c; background: #212123;}
+
+/***************Codages Fiches diverses**************/
+
+#body {background-position: center; height: auto; padding: 25px; width: 500px;  background-color: var(--annonces);color:var(--colortextgen);}
+
+.imagegif { max-width:435px!important; border: var(--bordertxt); padding: 5px;}
+.imgvava {width: 150px; height:240px;border: var( --bordertxt2);}
+.corps {text-align: justify; line-height: 15px; font-size: 13px;}
+.pseudo {text-transform: uppercase; font-family:cinzel;font-style: normal; font-weight: normal; color: var(--titre2); 
+  font-size: 30px; text-align: center; line-height:26px; text-shadow: 0 0 1px;}
+.pseudo2 {text-transform: uppercase; font-family:cinzel;font-style: normal; font-weight: normal; color: var(--it4)
+  font-size: 15px; text-align: center; line-height:26px; text-shadow: 0 0 1px;}
+.pseudo3 {text-transform: uppercase; font-family:cinzel;font-style: normal; font-weight: normal; color: #929293; 
+  font-size: 22px; text-align: center; line-height:26px; text-shadow: 0 0 1px;}
+.pseudo4 {text-transform: uppercase; font-family:cinzel;font-style: normal; font-weight: normal; color: #929293; 
+  font-size: 14px; text-align: center; line-height:26px; text-shadow: 0 0 1px;}
+.soustit {margin-top: 8px;    font-family: muli;font-size: 9px;  text-transform: uppercase;  letter-spacing: 1.7px;  color: #676767; text-align: center;}
+.bloc1 {width: 450px; text-align: justify; font-family: 'arial'; font-size: 13px;}
+.option {font-family: oswald;    font-size: 11px;   color: var(--slider); letter-spacing: 1px;    text-transform: uppercase; font-weight: bolder; }
+.option2 {font-family: oswald; font-size: 11px;  color: var(--slider);  letter-spacing: 2px; text-transform: uppercase;}
+.titrebloc { text-transform: uppercase;  font-family: cinzel;   font-style: normal; font-weight: normal; 
+color:#a46f34;  font-size: 27px; text-align: center;  line-height: 20px;}
+.titrebloc2 { text-transform: uppercase;  font-family: cinzel; font-style: normal;  color:#a8a8a8;
+ font-size: 30px;   text-align: center;  line-height: 20px;}
+.titrebloc3 { text-transform: uppercase;  font-family: cinzel;  font-style: normal;  font-weight: normal;
+ color: #a46f34;  font-size: 20px;  text-align: center; line-height: 20px;  text-shadow: 0 0 2px}
+.intbloc1 {  font-size: 13px; height: 120px; line-height: normal; margin-top: -15px; overflow-x: hidden; overflow-y: auto; 
+  padding: 10px 10px 10px; text-align: justify; background-color: var(--bodyline);}
+.intbloc2 {  font-size: 13px; height: 300px; line-height: normal; margin-top: -15px; overflow-x: hidden; overflow-y: auto; 
+  padding: 10px 10px 10px; text-align: justify; background-color: var(--bodyline);}
+.intbloc3 {background-color: var(--bodyline); text-align: justify; font-family: 'arial'; font-size: 13px; 
+  margin-top: -15px; overflow-x: hidden; overflow-y: auto; padding: 10px 10px 10px; height:70px;}
+.intbloc4 {color:var(--colortextgen); background-color: var(--bodyline); text-align: justify; font-family: 'arial'; 
+  font-size: 13px; margin-top: -15px; padding: 10px 10px 10px;line-height: 13pt;}
+.intbloc5 {color:var(--colortextgen); background-color: var(--bodyline); text-align: justify; font-family: 'arial'; 
+  font-size: 13px; margin-top: -15px; overflow-x: hidden; overflow-y: auto; padding: 10px 10px 10px; height:200px;}
+.intbloc6 {  font-size: 11px; height: 300px; line-height: normal; margin-top: -15px; overflow-x: hidden; overflow-y: auto; 
+  padding: 10px 10px 10px; text-align: justify; background-color: var(--bodyline);}
+.hrpoption {font-family: Oswald; font-style: normal; text-transform: uppercase; color: var(--slider); font-size: 11px; font-weight: bolder;}
+.identite3  {color: var(--colortextgen); max-height:310px;   overflow-y:auto;  overflow-x:hidden;  padding-right: 5px; 
+  padding-bottom:10px;   margin-top:-1px;   line-height:normal;  font-size:13px;   width:200px;
+  height: auto; background-color: var(--bodyline);padding-left:5px;   padding-top:5px;}
+.identite2  {color: var(--colortextgen); max-height:310px;   overflow-y:auto;  overflow-x:hidden;  padding-right: 5px; 
+  padding-bottom:10px;   margin-top:-1px;   line-height:normal;  font-size:13px;   width:200px;
+  height:310px; background-color: var(--bodyline);padding-left:5px;   padding-top:5px;}
+.ident { color: var(--colortextgen); max-height:230px;   overflow-y:auto;  overflow-x:hidden;  padding-right: 5px; padding-bottom:10px;   margin-top:-1px; line-height:normal;  font-size:13px; height:230px; background-color: var(--bodyline);   padding-left:5px;   padding-top:5px;}
+
+.fond1 {color: var(--colortextgen);font-size: 11px; font-family:arial; text-align: justify;  letter-spacing: 0px; line-height: 12px; width: 300px; 
+  overflow-x: hidden; overflow-y: auto; padding: 10px 10px 10px; text-align: justify; background-color: var(--bodyline); height:90px; max-height:90px;}
+.fond2 {color: var(--colortextgen);font-size: 11px; font-family:arial; text-align: justify;  letter-spacing: 0px; line-height: 12px; width: 300px; 
+  overflow-x: hidden; overflow-y: auto; padding: 10px 10px 10px; text-align: justify; background-color: var(--bodyline); height:70px; max-height:70px;}
+.fond3 {font-size: 11px; font-family:arial; text-align: justify;  letter-spacing: 0px; line-height: 12px; width: 273px; 
+  overflow-x: hidden; overflow-y: auto; padding: 10px 10px 10px; text-align: justify; background-color: var(--bodyline); height:130px; max-height:130px;}
+.titrelien {font-family: 'Absortile Medium'; font-style: normal; font-weight: normal; 
+  src: local('Absortile Medium'), url('Absortile.woff') format('woff'); color:#007798; font-size: 20px; line-height:20px;text-align:left;}
+.titrebottins {padding:5px; color: #356261; font-family:Oswald;  font-size:11px;  letter-spacing:6px; background-color: var(--bodyline); }
+.vavarp {border: 2px solid #35353c; width: 200px; height:90px; padding: 3px; object-fit:cover;}
+.cadre {background-color: var(--bodyline);  text-align: center; display: block;margin-left: 10px; margin-right: 10px;padding-top: 20px;padding-bottom: 20px;}
+.cadrepseudo {background-color: var(--bodyline); text-align: justify; padding: 12px; padding-top: 10px; padding-bottom: 10px; display: block; overflow: auto; max-height: 150px; font-size:13px;}
+.bottinpn {font-size: 11px; text-align:justify; line-height:normal; background-color:var(--fondb); }
